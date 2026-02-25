@@ -1,0 +1,616 @@
+17.png
+image 1920,1080
+18.png
+image 1920,1080
+19.png
+image 1920,1080
+20.png
+image 1920,1080
+21.png
+image 1920,1080
+22.png
+image 1920,1080
+23.png
+image 1920,1080
+24.png
+image 1920,1080
+25.png
+image 1920,1080
+audio/base.mp3
+music -
+audio/bio.mp3
+music -
+audio/btn10_eng.mp3
+music -
+audio/btn11_eng.mp3
+music -
+audio/btn12_eng.mp3
+music -
+audio/btn13_eng.mp3
+music -
+audio/btn14_eng.mp3
+music -
+audio/btn15_eng.mp3
+music -
+audio/btn16_eng.mp3
+music -
+audio/btn17_eng.mp3
+music -
+audio/btn18_eng.mp3
+music -
+audio/btn19_eng.mp3
+music -
+audio/btn20_eng.mp3
+music -
+audio/btn21_eng.mp3
+music -
+audio/btn22_eng.mp3
+music -
+audio/btn23_eng.mp3
+music -
+audio/btn24_eng.mp3
+music -
+audio/btn2_eng.mp3
+music -
+audio/btn3_eng.mp3
+music -
+audio/btn4_eng.mp3
+music -
+audio/btn5_eng.mp3
+music -
+audio/btn6_eng.mp3
+music -
+audio/btn7_eng.mp3
+music -
+audio/btn8_eng.mp3
+music -
+audio/btn9_eng.mp3
+music -
+audio/btn_end_eng.mp3
+music -
+audio/btn_solar_eng.mp3
+music -
+audio/btn_wind_eng.mp3
+music -
+audio/but_voice_10.mp3
+music -
+audio/but_voice_11.mp3
+music -
+audio/but_voice_12.mp3
+music -
+audio/but_voice_13.mp3
+music -
+audio/but_voice_14.mp3
+music -
+audio/but_voice_15.mp3
+music -
+audio/but_voice_16.mp3
+music -
+audio/but_voice_17.mp3
+music -
+audio/but_voice_18.mp3
+music -
+audio/but_voice_19.mp3
+music -
+audio/but_voice_2.mp3
+music -
+audio/but_voice_20.mp3
+music -
+audio/but_voice_21.mp3
+music -
+audio/but_voice_22.mp3
+music -
+audio/but_voice_23.mp3
+music -
+audio/but_voice_24.mp3
+music -
+audio/but_voice_25.mp3
+music -
+audio/but_voice_26.mp3
+music -
+audio/but_voice_27.mp3
+music -
+audio/but_voice_3.mp3
+music -
+audio/but_voice_4.mp3
+music -
+audio/but_voice_5.mp3
+music -
+audio/but_voice_6.mp3
+music -
+audio/but_voice_7.mp3
+music -
+audio/but_voice_8.mp3
+music -
+audio/but_voice_9.mp3
+music -
+audio/ca_eng.mp3
+music -
+audio/candle_voice_1.mp3
+music -
+audio/candle_voice_2.mp3
+music -
+audio/candle_voice_3.mp3
+music -
+audio/ed1_eng.mp3
+music -
+audio/ed2_eng.mp3
+music -
+audio/ed3_eng.mp3
+music -
+audio/ed_voice 4.mp3
+music -
+audio/ed_voice_1.mp3
+music -
+audio/ed_voice_2.mp3
+music -
+audio/ed_voice_3.mp3
+music -
+audio/edison_voice_1.mp3
+music -
+audio/edison_voice_2.mp3
+music -
+audio/edison_voice_3.mp3
+music -
+audio/ell1_eng.mp3
+music -
+audio/ell2_eng.mp3
+music -
+audio/ell3_eng.mp3
+music -
+audio/ell4_eng.mp3
+music -
+audio/english/but_voice_1.mp3
+music -
+audio/f1_eng.mp3
+music -
+audio/f_2_eng.mp3
+music -
+audio/f_3_eng.mp3
+music -
+audio/ff1_eng.mp3
+music -
+audio/ff2_eng.mp3
+music -
+audio/fight.mp3
+music -
+audio/fire_voice_1.mp3
+music -
+audio/fire_voice_2.mp3
+music -
+audio/fire_voice_3.mp3
+music -
+audio/fire_voice_4.mp3
+music -
+audio/gasLamp_voice_1.mp3
+music -
+audio/gasLamp_voice_2.mp3
+music -
+audio/gasLamp_voice_3.mp3
+music -
+audio/gasLantern_voice_1.mp3
+music -
+audio/gasLantern_voice_2.mp3
+music -
+audio/gasLantern_voice_3.mp3
+music -
+audio/ker1_eng.mp3
+music -
+audio/ker2_eng.mp3
+music -
+audio/ker3_eng.mp3
+music -
+audio/led10_eng.mp3
+music -
+audio/led11_eng.mp3
+music -
+audio/led12_eng.mp3
+music -
+audio/led1_eng.mp3
+music -
+audio/led2_eng.mp3
+music -
+audio/led3_eng.mp3
+music -
+audio/led4_eng.mp3
+music -
+audio/led5_eng.mp3
+music -
+audio/led6_eng.mp3
+music -
+audio/led7_eng.mp3
+music -
+audio/led8_eng.mp3
+music -
+audio/led9_eng.mp3
+music -
+audio/led_end_eng.mp3
+music -
+audio/led_f_1_eng.mp3
+music -
+audio/led_f_2_eng.mp3
+music -
+audio/led_f_3_eng.mp3
+music -
+audio/led_f_4_eng.mp3
+music -
+audio/ledi_voice_1.mp3
+music -
+audio/ledi_voice_1.opus
+music -
+audio/ledi_voice_10.mp3
+music -
+audio/ledi_voice_11.mp3
+music -
+audio/ledi_voice_12.mp3
+music -
+audio/ledi_voice_13.mp3
+music -
+audio/ledi_voice_14.mp3
+music -
+audio/ledi_voice_15.mp3
+music -
+audio/ledi_voice_16.mp3
+music -
+audio/ledi_voice_17.mp3
+music -
+audio/ledi_voice_18.mp3
+music -
+audio/ledi_voice_19.mp3
+music -
+audio/ledi_voice_2.mp3
+music -
+audio/ledi_voice_20.mp3
+music -
+audio/ledi_voice_21.mp3
+music -
+audio/ledi_voice_22.mp3
+music -
+audio/ledi_voice_23.mp3
+music -
+audio/ledi_voice_25.mp3
+music -
+audio/ledi_voice_26.mp3
+music -
+audio/ledi_voice_27.mp3
+music -
+audio/ledi_voice_3.mp3
+music -
+audio/ledi_voice_4.mp3
+music -
+audio/ledi_voice_5.mp3
+music -
+audio/ledi_voice_6.mp3
+music -
+audio/ledi_voice_7.mp3
+music -
+audio/ledi_voice_8.mp3
+music -
+audio/ledi_voice_9.mp3
+music -
+audio/light1_eng.mp3
+music -
+audio/light2_eng.mp3
+music -
+audio/lih1_eng.mp3
+music -
+audio/lih2_eng.mp3
+music -
+audio/lih3_eng.mp3
+music -
+audio/lt1_eng.mp3
+music -
+audio/lt2_eng.mp3
+music -
+audio/lt3_eng.mp3
+music -
+audio/lt4_eng.mp3
+music -
+audio/lt5_eng.mp3
+music -
+audio/lt6_eng.mp3
+music -
+audio/lt7_eng.mp3
+music -
+audio/lt8_eng.mp3
+music -
+audio/lt9_eng.mp3
+music -
+audio/ma2_eng.mp3
+music -
+audio/ma3_eng.mp3
+music -
+audio/oilLamp_voice_1.mp3
+music -
+audio/oilLamp_voice_2.mp3
+music -
+audio/oilLamp_voice_3.mp3
+music -
+audio/te1_eng.mp3
+music -
+audio/tesla_voice_1.mp3
+music -
+audio/tesla_voice_2.mp3
+music -
+audio/tesla_voice_3.mp3
+music -
+audio/ukrainian/but_voice_1.mp3
+music -
+images/E1.png
+image 832,1248
+images/E2.png
+image 832,1248
+images/E3.png
+image 832,1248
+images/E4.png
+image 832,1248
+images/E5.png
+image 832,1248
+images/E_stat.png
+image 1024,1536
+images/T1.png
+image 832,1248
+images/T2.png
+image 832,1248
+images/T3.png
+image 832,1248
+images/T4.png
+image 832,1248
+images/T5.png
+image 832,1248
+images/T_stat.png
+image 1024,1536
+images/bg/bgbase.jpg
+image 1200,800
+images/bg/cave.png
+image 1920,1080
+images/bg/house.jpg
+image 1920,1080
+images/bg/sun.jpg
+image 1920,1080
+images/bg/tree .jpg
+image 1024,666
+images/bubble.png
+image 1900,900
+images/ed.ogv
+video -
+images/ed.webm
+video -
+images/ed1.png
+image 832,1248
+images/ed10.png
+image 832,1248
+images/ed11.png
+image 832,1248
+images/ed12.png
+image 832,1248
+images/ed13.png
+image 832,1248
+images/ed2.png
+image 1024,1536
+images/ed3.png
+image 832,1248
+images/ed4.png
+image 832,1248
+images/ed5.png
+image 832,1248
+images/ed6.png
+image 832,1248
+images/ed7.png
+image 832,1248
+images/ed8.png
+image 832,1248
+images/ed9.png
+image 832,1248
+images/edison_an.ogv
+video -
+images/edison_an.webm
+video -
+images/edison_bg.png
+image 1536,1024
+images/f1.png
+image 1024,1536
+images/f10.png
+image 832,1248
+images/f2.png
+image 832,1248
+images/f3.png
+image 832,1248
+images/f4.png
+image 832,1248
+images/f5.png
+image 832,1248
+images/f6.png
+image 832,1248
+images/f7.png
+image 832,1248
+images/f8.png
+image 832,1248
+images/f9.png
+image 832,1248
+images/fire1.png
+image 1920,1080
+images/fire2.png
+image 1920,1080
+images/fire3.png
+image 1920,1080
+images/fire4.png
+image 1920,1080
+images/fire5.png
+image 1920,1080
+images/fire6.png
+image 1920,1080
+images/fire_bg.png
+image 1536,1024
+images/flourescent_bulb1.png
+image 832,1248
+images/flourescent_bulb2.png
+image 832,1248
+images/flourescent_bulb3.png
+image 1024,1536
+images/flourescent_bulb4.png
+image 832,1248
+images/gLamp1.png
+image 1024,1024
+images/gLamp2.png
+image 1024,1024
+images/gLamp3.png
+image 1024,1024
+images/gLamp4.png
+image 1024,1024
+images/gasLan1.png
+image 832,1248
+images/gasLan2.png
+image 832,1248
+images/gasLan3.png
+image 832,1248
+images/gasLan4.png
+image 832,1248
+images/gasLan5.png
+image 832,1248
+images/gas_lamp_bg.png
+image 1536,1024
+images/halogenBulb1.png
+image 832,1248
+images/halogenBulb2.png
+image 832,1248
+images/halogenBulb3.png
+image 1024,1536
+images/halogenBulb4.png
+image 832,1248
+images/house.ogv
+video -
+images/house_bg.jpg
+image 1280,853
+images/house_bg.ogv
+video -
+images/house_bg.webm
+video -
+images/l_bg.png
+image 1248,751
+images/l_ed1.png
+image 832,1248
+images/l_ed2.png
+image 832,1248
+images/l_ed3.png
+image 832,1248
+images/l_ed4.png
+image 832,1248
+images/l_ed5.png
+image 832,1248
+images/l_ed6.png
+image 832,1248
+images/lantern_bg.png
+image 1248,751
+images/ledi/ledi3.png
+image 832,1248
+images/ledi/ledi4.png
+image 832,1248
+images/ledi/ledi5.png
+image 832,1248
+images/ledi/ledi6.png
+image 832,1248
+images/ledi/ledi7.png
+image 832,1248
+images/ledi1.png
+image 832,1248
+images/ledi2.png
+image 832,1248
+images/ledi3.png
+image 832,1248
+images/ledi4.png
+image 832,1248
+images/lediS1.png
+image 832,1248
+images/lediS2.png
+image 832,1248
+images/lediS3.png
+image 687,1024
+images/li2.png
+image 1024,1536
+images/li3.png
+image 832,1248
+images/li4.png
+image 832,1248
+images/oilLamp2.png
+image 832,1248
+images/oilLamp3.png
+image 1024,1536
+images/oilLamp4.png
+image 832,1248
+images/oilLamp5.png
+image 832,1248
+images/stone1.png
+image 1920,1080
+images/stone2.png
+image 1920,1080
+images/stone3.png
+image 1920,1080
+images/stone4.png
+image 1920,1080
+images/stone5.png
+image 1920,1080
+images/stone6.png
+image 1920,1080
+images/sunpan_bg.png
+image 1536,1024
+images/tes1.png
+image 1024,1536
+images/tes10.png
+image 832,1248
+images/tes2.png
+image 832,1248
+images/tes3.png
+image 832,1248
+images/tes4.png
+image 832,1248
+images/tes5.png
+image 832,1248
+images/tes6.png
+image 832,1248
+images/tes7.png
+image 1024,1536
+images/tes8.png
+image 832,1248
+images/tes9.png
+image 832,1248
+images/tesla_an.ogv
+video -
+images/tesla_an.webm
+video -
+images/tesla_ani.webm
+video -
+images/tesla_anim.ogv
+video -
+images/tesla_bg.png
+image 1536,1024
+images/th1.png
+image 832,1248
+images/th2.png
+image 832,1248
+images/th3.png
+image 832,1248
+images/th4.png
+image 832,1248
+images/tree.ogv
+video -
+images/tree.webm
+video -
+images/w_bg.png
+image 1536,1024
+images/windmill_bg.ogv
+video -
+images/windmill_bg.webm
+video -
+images/с1.png
+image 832,1248
+images/с2.png
+image 832,1248
+images/с3.png
+image 832,1248
+images/с4.png
+image 832,1248
+images/с5.png
+image 832,1248
+images/с6.png
+image 1024,1536
